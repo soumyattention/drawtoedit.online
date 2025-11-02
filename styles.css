@@ -1,42 +1,42 @@
 /* ========================================
-   CSS Variables - Warm Pastel Color Palette
+   CSS Variables - Modern Bold Color Palette
    ======================================== */
 :root {
-    /* Primary Colors - Warm Pastels */
-    --color-peach: #FFB8AA;
-    --color-coral: #FF9A8B;
-    --color-pink: #FF6A88;
-    --color-rose: #FFE5E0;
-    --color-cream: #FFF5F3;
-    --color-apricot: #FFDBC5;
-    --color-sunset: #FFD5C2;
+    /* Primary Colors - Deep Blues & Electric Accents */
+    --color-peach: #6366F1;
+    --color-coral: #4F46E5;
+    --color-pink: #8B5CF6;
+    --color-rose: #EEF2FF;
+    --color-cream: #F9FAFB;
+    --color-apricot: #C7D2FE;
+    --color-sunset: #A5B4FC;
 
     /* Accent Colors */
-    --color-lavender: #E5D9F2;
-    --color-mint: #D4F1F4;
-    --color-lemon: #FFF9E3;
+    --color-lavender: #10B981;
+    --color-mint: #06B6D4;
+    --color-lemon: #FEF3C7;
 
     /* Neutral Colors */
     --color-white: #FFFFFF;
-    --color-gray-50: #FAFAFA;
-    --color-gray-100: #F5F5F5;
-    --color-gray-200: #EEEEEE;
-    --color-gray-300: #E0E0E0;
-    --color-gray-400: #BDBDBD;
-    --color-gray-500: #9E9E9E;
-    --color-gray-600: #757575;
-    --color-gray-700: #616161;
-    --color-gray-800: #424242;
-    --color-gray-900: #212121;
+    --color-gray-50: #F9FAFB;
+    --color-gray-100: #F3F4F6;
+    --color-gray-200: #E5E7EB;
+    --color-gray-300: #D1D5DB;
+    --color-gray-400: #9CA3AF;
+    --color-gray-500: #6B7280;
+    --color-gray-600: #4B5563;
+    --color-gray-700: #374151;
+    --color-gray-800: #1F2937;
+    --color-gray-900: #111827;
 
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, #FF9A8B 0%, #FF6A88 100%);
-    --gradient-secondary: linear-gradient(135deg, #FFD5C2 0%, #FFB8AA 100%);
-    --gradient-soft: linear-gradient(135deg, #FFF5F3 0%, #FFE5E0 100%);
+    --gradient-primary: linear-gradient(135deg, #4F46E5 0%, #8B5CF6 100%);
+    --gradient-secondary: linear-gradient(135deg, #A5B4FC 0%, #6366F1 100%);
+    --gradient-soft: linear-gradient(135deg, #F9FAFB 0%, #EEF2FF 100%);
 
     /* Typography */
-    --font-primary: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-    --font-display: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-display: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
     /* Spacing */
     --spacing-xs: 0.5rem;
@@ -59,7 +59,7 @@
     --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
     --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
     --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-    --shadow-warm: 0 10px 30px rgba(255, 106, 136, 0.15);
+    --shadow-warm: 0 10px 30px rgba(99, 102, 241, 0.2);
 
     /* Transitions */
     --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
